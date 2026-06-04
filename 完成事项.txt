@@ -1,0 +1,8 @@
+整体完成项：
+1、SVID、DVID、ECID、CEID、ReportID的实现，需要提供界面可视化，有增删查改功能
+2、Message的记录，通过使用xml记录，又叫SMN，最新的标准实现
+3、整体架构采用DDD4层架构实现
+
+待完成项：
+1、SVID、DVID、ECID、CEID、ReportID的实现，需要提供界面可视化，有增删查改功能
+2、Message的记录，通过使用xml记录，又叫SMN，最新的标准实现

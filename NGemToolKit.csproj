@@ -1,0 +1,44 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>netstandard2.0</TargetFramework>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Folder Include="Services\PJobService\" />
+    <Folder Include="Services\CJobService\" />
+    <Folder Include="Services\AlarmService\" />
+    <Folder Include="Services\CarrierService\" />
+    <Folder Include="Services\SubStrateService\" />
+    <Folder Include="Services\RecipeService\" />
+    <Folder Include="Services\CollectEventService\" />
+    <Folder Include="Services\ReportService\" />
+    <Folder Include="Protocol\E30\CollectEvent\" />
+    <Folder Include="Protocol\E30\HSMSMessage\EquipmentControlMessage\" />
+    <Folder Include="Protocol\E30\HSMSMessage\MaterialStatusMessage\" />
+    <Folder Include="Protocol\E30\HSMSMessage\MaterialControlMessage\" />
+    <Folder Include="Protocol\E30\HSMSMessage\ExceptionHandMessage\" />
+    <Folder Include="Protocol\E30\HSMSMessage\DataCollectionMessage\" />
+    <Folder Include="Protocol\E30\HSMSMessage\ProcessProgramMessage\" />
+    <Folder Include="Protocol\E30\HSMSMessage\SystemErrorMessage\" />
+    <Folder Include="Protocol\E30\HSMSMessage\TerminalServiceMessage\" />
+    <Folder Include="Protocol\E30\HSMSMessage\WaferMappingMessage\" />
+    <Folder Include="Protocol\E30\HSMSMessage\DataSetTransfersMessage\" />
+    <Folder Include="Protocol\E30\HSMSMessage\ObjectServiceMessage\" />
+    <Folder Include="Protocol\E30\HSMSMessage\RecipeManagementMessage\" />
+    <Folder Include="Protocol\E30\HSMSMessage\ProcessManagementMessage\" />
+    <Folder Include="Protocol\E30\HSMSMessage\SubSystemControlMessage\" />
+    <Folder Include="Protocol\E30\HSMSMessage\EquipmentDiagnosticsMessage\" />
+    <Folder Include="Protocol\E30\Report\" />
+    <Folder Include="Protocol\E30\DataCollection\" />
+    <Folder Include="Protocol\E30\RemoteCommand\" />
+    <Folder Include="Protocol\E30\ProcessProgramData\" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="MediatR" Version="9.0.0" />
+    <PackageReference Include="Microsoft.Extensions.Logging" Version="10.0.5" />
+    <PackageReference Include="System.IO.Pipelines" Version="10.0.5" />
+  </ItemGroup>
+
+</Project>
